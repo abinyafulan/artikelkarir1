@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mimpi tanpa rencana adalah angan-angan. Pelajari cara menyusun roadmap karir yang konkret, fleksibel, dan realistis untuk 5 tahun ke depan.">
+<meta name="keywords" content="perencanaan karir mahasiswa, perencanaan strategis, karir, trainingsemarang">
+<title>Roadmap Karir: Cara Menyusun Rencana 5 Tahun ke Depan | Perencanaan Karir Mahasiswa</title>
+<link rel="canonical" href="https://trainingsemarang.com/careerrontgen.htm">
+<style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Source+Sans+3:wght@300;400;500;600&display=swap');
+    
+    :root {
+        --navy: #1a2744;
+        --gold: #c9a84c;
+        --gold-light: #f0d98c;
+        --cream: #faf8f3;
+        --text: #2d3748;
+        --text-light: #718096;
+        --border: #e2d9c8;
+        --white: #ffffff;
+    }
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+        font-family: 'Source Sans 3', sans-serif;
+        background: var(--cream);
+        color: var(--text);
+        line-height: 1.8;
+    }
+    
+    /* Top Nav */
+    .top-nav {
+        background: var(--navy);
+        padding: 12px 0;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+    }
+    .top-nav .nav-inner {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .top-nav .site-name {
+        color: var(--gold);
+        font-family: 'Playfair Display', serif;
+        font-size: 1rem;
+        font-weight: 700;
+        text-decoration: none;
+    }
+    .top-nav .back-home {
+        color: #aab;
+        text-decoration: none;
+        font-size: 0.85rem;
+        transition: color 0.2s;
+    }
+    .top-nav .back-home:hover { color: var(--gold); }
+    
+    /* Hero */
+    .article-hero {
+        background: linear-gradient(135deg, var(--navy) 0%, #2a3f7a 60%, #1a2744 100%);
+        padding: 60px 20px 50px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+    .article-hero::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(ellipse at center, rgba(201,168,76,0.08) 0%, transparent 70%);
+    }
+    .article-hero .article-num {
+        display: inline-block;
+        background: var(--gold);
+        color: var(--navy);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 2px;
+        padding: 4px 14px;
+        border-radius: 20px;
+        margin-bottom: 18px;
+        text-transform: uppercase;
+    }
+    .article-hero h1 {
+        font-family: 'Playfair Display', serif;
+        color: white;
+        font-size: clamp(1.6rem, 4vw, 2.5rem);
+        line-height: 1.3;
+        max-width: 750px;
+        margin: 0 auto 16px;
+        font-weight: 700;
+    }
+    .article-hero .hero-desc {
+        color: rgba(255,255,255,0.7);
+        font-size: 1rem;
+        max-width: 600px;
+        margin: 0 auto 20px;
+    }
+    .article-tag {
+        display: inline-block;
+        background: rgba(201,168,76,0.15);
+        color: var(--gold-light);
+        border: 1px solid rgba(201,168,76,0.3);
+        font-size: 0.8rem;
+        padding: 5px 14px;
+        border-radius: 20px;
+    }
+    
+    /* Content */
+    .content-wrapper {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 50px 20px 60px;
+    }
+    
+    .article-body h2 {
+        font-family: 'Playfair Display', serif;
+        color: var(--navy);
+        font-size: 1.5rem;
+        margin: 36px 0 14px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid var(--gold);
+        display: inline-block;
+    }
+    .article-body h3 {
+        color: var(--navy);
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin: 24px 0 10px;
+    }
+    .article-body p {
+        color: var(--text);
+        font-size: 1.05rem;
+        margin-bottom: 18px;
+    }
+    .article-body ul, .article-body ol {
+        margin: 0 0 18px 22px;
+    }
+    .article-body li {
+        margin-bottom: 8px;
+        font-size: 1.02rem;
+        color: var(--text);
+    }
+    .article-body strong { color: var(--navy); }
+    .article-body em { color: #5a6a8a; font-style: italic; }
+    
+    .highlight-box {
+        background: linear-gradient(135deg, #fff8e7, #fef5dc);
+        border-left: 4px solid var(--gold);
+        border-radius: 0 12px 12px 0;
+        padding: 20px 24px;
+        margin: 28px 0;
+    }
+    .highlight-box h3 {
+        color: #8a6a0a;
+        margin: 0 0 8px;
+        font-size: 1rem;
+    }
+    .highlight-box p {
+        color: #5a4a0a;
+        margin: 0;
+        font-size: 0.97rem;
+    }
+    
+    /* CTA */
+    .cta-section {
+        background: linear-gradient(135deg, var(--navy), #2a3f7a);
+        border-radius: 16px;
+        padding: 40px 36px;
+        text-align: center;
+        margin: 50px 0 40px;
+        box-shadow: 0 8px 40px rgba(26,39,68,0.25);
+    }
+    .cta-section h3 {
+        font-family: 'Playfair Display', serif;
+        color: white;
+        font-size: 1.4rem;
+        margin-bottom: 12px;
+    }
+    .cta-section p {
+        color: rgba(255,255,255,0.75);
+        margin-bottom: 24px;
+        font-size: 0.97rem;
+    }
+    .cta-btn {
+        display: inline-block;
+        background: linear-gradient(135deg, var(--gold), #e8c060);
+        color: var(--navy);
+        font-weight: 700;
+        font-size: 1rem;
+        padding: 14px 36px;
+        border-radius: 50px;
+        text-decoration: none;
+        transition: transform 0.2s, box-shadow 0.2s;
+        box-shadow: 0 4px 20px rgba(201,168,76,0.4);
+    }
+    .cta-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 28px rgba(201,168,76,0.5);
+    }
+    
+    /* Article Navigation */
+    .article-nav {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        margin-top: 20px;
+        flex-wrap: wrap;
+    }
+    .nav-btn {
+        background: white;
+        color: var(--navy);
+        border: 2px solid var(--border);
+        padding: 12px 22px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 600;
+        transition: all 0.2s;
+    }
+    .nav-btn:hover {
+        border-color: var(--gold);
+        color: var(--gold);
+    }
+    .nav-btn.disabled {
+        opacity: 0.35;
+        cursor: default;
+    }
+    
+    /* Footer */
+    footer {
+        background: var(--navy);
+        color: rgba(255,255,255,0.5);
+        text-align: center;
+        padding: 24px;
+        font-size: 0.85rem;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+
+    @media (max-width: 600px) {
+        .article-hero { padding: 40px 16px 36px; }
+        .content-wrapper { padding: 30px 16px 40px; }
+        .cta-section { padding: 28px 20px; }
+    }
+
+</style>
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="nav-inner">
+    <a href="dashboard.html" class="site-name">✦ Perencanaan Karir Mahasiswa</a>
+    <a href="dashboard.html" class="back-home">← Kembali ke Dashboard</a>
+  </div>
+</nav>
+
+<header class="article-hero">
+  <div class="article-num">Artikel 30 dari 30</div>
+  <h1>Roadmap Karir: Cara Menyusun Rencana 5 Tahun ke Depan</h1>
+  <p class="hero-desc">Mimpi tanpa rencana adalah angan-angan. Pelajari cara menyusun roadmap karir yang konkret, fleksibel, dan realistis untuk 5 tahun ke depan.</p>
+  <span class="article-tag">Perencanaan Strategis</span>
+</header>
+
+<main class="content-wrapper">
+  <div class="article-body">
+    
+        <p>Telah sampailah kita ke artikel terakhir dan mungkin yang paling komprehensif dalam perjalanan <strong>perencanaan karir mahasiswa</strong> ini. Semua yang sudah kita bahas—self-assessment, membangun skill, networking, dan lainnya—bermuara pada satu hal: kemampuan menyusun roadmap karir yang akan memandu langkahmu.</p>
+
+        <h2>Mengapa Rencana 5 Tahun?</h2>
+        <p>Lima tahun adalah horizon yang cukup panjang untuk bermakna tapi cukup dekat untuk konkret. Terlalu pendek dan kamu hanya berpikir taktis. Terlalu panjang dan rencana menjadi abstrak dan kehilangan daya motivasinya.</p>
+
+        <h2>Framework Menyusun Roadmap Karir</h2>
+
+        <h3>Langkah 1: Tentukan Visi Karir 5 Tahun</h3>
+        <p>Tutup mata dan bayangkan: 5 tahun dari sekarang, seperti apa kehidupan profesionalmu yang ideal? Posisi apa yang kamu pegang? Di industri apa? Jenis perusahaan seperti apa? Bagaimana dampak yang kamu ciptakan? Tuliskan dengan sangat spesifik.</p>
+
+        <h3>Langkah 2: Identifikasi Milestones Tahunan</h3>
+        <p>Bekerja mundur dari visi 5 tahunmu. Apa yang perlu terjadi di tahun ke-4 agar tahun ke-5 bisa tercapai? Apa yang perlu ada di tahun ke-3? Dan seterusnya hingga tahun pertama setelah lulus.</p>
+
+        <div class="highlight-box">
+          <h3>🗺️ Template Roadmap Sederhana</h3>
+          <p><strong>Tahun 1:</strong> Landing pekerjaan/magang pertama, membangun fondasi skill, membangun jaringan awal. <strong>Tahun 2-3:</strong> Spesialisasi, naik posisi atau pindah ke peluang yang lebih baik, mulai membangun reputasi. <strong>Tahun 4-5:</strong> Leadership role, spesialisasi mendalam atau lateral move strategis, mungkin entrepreneurship atau lanjut studi.</p>
+        </div>
+
+        <h3>Langkah 3: Tentukan Skill yang Dibutuhkan</h3>
+        <p>Untuk setiap milestone yang kamu tetapkan, identifikasi skill apa yang dibutuhkan untuk mencapainya. Ini akan memberimu roadmap pengembangan diri yang sangat spesifik dan terarah.</p>
+
+        <h3>Langkah 4: Identifikasi Sumber Daya</h3>
+        <p>Apa yang kamu butuhkan untuk mencapai setiap milestone? Orang (mentor, koneksi), pendidikan (kursus, sertifikasi, gelar lanjut), pengalaman (jenis proyek atau pekerjaan), dan modal (finansial jika relevan).</p>
+
+        <h3>Langkah 5: Buat Action Plan untuk 90 Hari Pertama</h3>
+        <p>Rencana 5 tahun yang brilian tidak berguna tanpa action plan konkret untuk 90 hari ke depan. Apa 3 hal spesifik yang bisa kamu lakukan dalam 90 hari untuk mulai bergerak ke arah yang benar?</p>
+
+        <h2>Pentingnya Fleksibilitas</h2>
+        <p>Rencana karir bukanlah kontrak mati. Dunia berubah, kamu berubah, peluang datang dan pergi. Yang penting bukan mengikuti rencana secara kaku, tapi punya arah yang cukup jelas sehingga kamu bisa membuat keputusan yang intentional, bukan reaktif.</p>
+
+        <h2>Review dan Update Secara Berkala</h2>
+        <p>Jadwalkan review roadmap karirmu setiap 6 bulan. Tanyakan: Apakah masih relevan? Apa yang sudah berubah? Apa yang perlu disesuaikan? Kebiasaan refleksi reguler ini akan membuatmu selalu on track bahkan saat jalan yang ditempuh berbelok dari yang direncanakan.</p>
+
+        <h2>Mulai Hari Ini</h2>
+        <p>Semua pengetahuan di 30 artikel ini tidak ada artinya tanpa satu hal: tindakan. Mulai dari yang paling sederhana—ambil selembar kertas dan tuliskan visi karir 5 tahunmu sekarang. Tidak perlu sempurna, yang penting dimulai.</p>
+
+        <p>Perjalanan <strong>perencanaan karir mahasiswa</strong> yang sukses dimulai dari satu keputusan: keputusan untuk tidak menyerahkan masa depanmu kepada nasib, melainkan mengambilnya dengan kedua tanganmu sendiri. Kamu sudah membaca sampai di sini—itu bukti bahwa kamu serius. Sekarang, saatnya bertindak.</p>
+        
+  </div>
+
+  <!-- CTA Section -->
+  <div class="cta-section">
+    <h3>🎯 Siap Akselerasi Karir Kamu?</h3>
+    <p>Ikuti program <strong>Career Rontgen</strong> dari Training Semarang — konsultasi mendalam untuk memetakan potensi dan merancang jalur karir terbaik untukmu sebagai mahasiswa.</p>
+    <a href="https://trainingsemarang.com/careerrontgen.htm" target="_blank" class="cta-btn">Pelajari Program Career Rontgen →</a>
+  </div>
+
+  <nav class="article-nav">
+    <a href="artikel-29.html" class="nav-btn">← Artikel Sebelumnya</a>
+    <a href="dashboard.html" class="nav-btn">🏠 Dashboard</a>
+    <span class="nav-btn disabled">Artikel Berikutnya →</span>
+  </nav>
+</main>
+
+<footer>
+  <p>Konten <strong>Perencanaan Karir Mahasiswa</strong> — Didukung oleh 
+    <a href="https://trainingsemarang.com/careerrontgen.htm" target="_blank">Training Semarang Career Rontgen</a>
+  </p>
+  <p style="margin-top:6px;">© 2025 trainingsemarang.com | Hak Cipta Dilindungi</p>
+</footer>
+
+</body>
+</html>
